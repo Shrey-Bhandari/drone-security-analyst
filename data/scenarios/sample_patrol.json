@@ -1,0 +1,175 @@
+{
+  "session_name": "24h_property_patrol_demo",
+  "telemetry": [
+    {
+      "timestamp": "2026-12-24T09:04:55",
+      "latitude": 18.52040,
+      "longitude": 73.85670,
+      "altitude_m": 25.0,
+      "location": "main_gate"
+    },
+    {
+      "timestamp": "2026-12-24T09:15:08",
+      "latitude": 18.52085,
+      "longitude": 73.85710,
+      "altitude_m": 28.5,
+      "location": "parking_area"
+    },
+    {
+      "timestamp": "2026-12-24T10:15:04",
+      "latitude": 18.52042,
+      "longitude": 73.85672,
+      "altitude_m": 24.5,
+      "location": "main_gate"
+    },
+    {
+      "timestamp": "2026-12-24T11:29:50",
+      "latitude": 18.52120,
+      "longitude": 73.85695,
+      "altitude_m": 22.0,
+      "location": "garage"
+    },
+    {
+      "timestamp": "2026-12-24T13:10:05",
+      "latitude": 18.52086,
+      "longitude": 73.85712,
+      "altitude_m": 29.0,
+      "location": "parking_area"
+    },
+    {
+      "timestamp": "2026-12-24T14:44:57",
+      "latitude": 18.52160,
+      "longitude": 73.85745,
+      "altitude_m": 26.0,
+      "location": "warehouse"
+    },
+    {
+      "timestamp": "2026-12-24T16:20:06",
+      "latitude": 18.52041,
+      "longitude": 73.85669,
+      "altitude_m": 25.5,
+      "location": "main_gate"
+    },
+    {
+      "timestamp": "2026-12-24T18:05:00",
+      "latitude": 18.52084,
+      "longitude": 73.85709,
+      "altitude_m": 27.0,
+      "location": "parking_area"
+    },
+    {
+      "timestamp": "2026-12-24T22:34:54",
+      "latitude": 18.52043,
+      "longitude": 73.85671,
+      "altitude_m": 23.5,
+      "location": "main_gate"
+    },
+    {
+      "timestamp": "2026-12-24T23:10:05",
+      "latitude": 18.52158,
+      "longitude": 73.85744,
+      "altitude_m": 24.0,
+      "location": "warehouse"
+    },
+    {
+      "timestamp": "2026-12-24T23:14:56",
+      "latitude": 18.52161,
+      "longitude": 73.85746,
+      "altitude_m": 23.8,
+      "location": "warehouse"
+    },
+    {
+      "timestamp": "2026-12-24T23:19:03",
+      "latitude": 18.52159,
+      "longitude": 73.85745,
+      "altitude_m": 24.2,
+      "location": "warehouse"
+    },
+    {
+      "timestamp": "2026-12-25T00:40:04",
+      "latitude": 18.52121,
+      "longitude": 73.85696,
+      "altitude_m": 21.5,
+      "location": "garage"
+    },
+    {
+      "timestamp": "2026-12-25T02:15:00",
+      "latitude": 18.52040,
+      "longitude": 73.85670,
+      "altitude_m": 24.0,
+      "location": "main_gate"
+    }
+  ],
+  "frames": [
+    {
+      "frame_number": 1,
+      "timestamp": "2026-12-24T09:05:00",
+      "description": "A white sedan entering the perimeter road during morning shift change."
+    },
+    {
+      "frame_number": 2,
+      "timestamp": "2026-12-24T09:15:00",
+      "description": "A silver car parked in bay 4 and a person walking toward the office."
+    },
+    {
+      "frame_number": 3,
+      "timestamp": "2026-12-24T10:15:00",
+      "description": "A blue truck passing slowly past the barrier."
+    },
+    {
+      "frame_number": 4,
+      "timestamp": "2026-12-24T11:30:00",
+      "description": "Empty service apron with closed shutter doors and cardboard crates stacked neatly."
+    },
+    {
+      "frame_number": 5,
+      "timestamp": "2026-12-24T13:10:00",
+      "description": "A black motorbike parked beside a silver car."
+    },
+    {
+      "frame_number": 6,
+      "timestamp": "2026-12-24T14:45:00",
+      "description": "A blue pickup unloading supplies near the loading dock while a worker is walking nearby."
+    },
+    {
+      "frame_number": 7,
+      "timestamp": "2026-12-24T16:20:00",
+      "description": "A red motorcycle exiting onto the main road."
+    },
+    {
+      "frame_number": 8,
+      "timestamp": "2026-12-24T18:05:00",
+      "description": "A silver car parked in bay 4 under evening floodlights."
+    },
+    {
+      "frame_number": 9,
+      "timestamp": "2026-12-24T22:35:00",
+      "description": "A blue truck passing near the closed entrance barrier after hours."
+    },
+    {
+      "frame_number": 10,
+      "timestamp": "2026-12-24T23:10:00",
+      "description": "A person walking near the side cargo door in the dark."
+    },
+    {
+      "frame_number": 11,
+      "timestamp": "2026-12-24T23:15:00",
+      "description": "A person lingering beside the locked side shutter."
+    },
+    {
+      "frame_number": 12,
+      "timestamp": "2026-12-24T23:19:00",
+      "description": "A person loitering near the perimeter fence behind the loading bay."
+    },
+    {
+      "frame_number": 13,
+      "timestamp": "2026-12-25T00:40:00",
+      "description": "A black sedan idling outside the locked vehicle bay."
+    },
+    {
+      "frame_number": 14,
+      "timestamp": "2026-12-25T02:15:00",
+      "description": "Perimeter lights clear; no vehicles or pedestrians visible."
+    }
+  ]
+}

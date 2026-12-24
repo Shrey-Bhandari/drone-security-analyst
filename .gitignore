@@ -1,0 +1,66 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+ENV/
+.conda/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytestdebug.log
+
+# Test and coverage output
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+test-results/
+
+# Runtime SQLite databases
+data/*.db
+data/*.db-wal
+data/*.db-shm
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+
+# Local environment variables and credentials
+.env
+.env.*
+*.env
+!.env.example
+.streamlit/secrets.toml
+secrets/
+*.secret*
+credentials*
+*credential*
+*token*
+*api_key*
+*api-key*
+*apikey*
+*.pem
+*.key
+*.p12
+*.pfx
+config/local.*
+config/*secret*
+config/*credential*
+config/*token*
+config/*api_key*
+config/*api-key*
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

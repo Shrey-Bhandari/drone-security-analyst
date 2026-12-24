@@ -1,0 +1,57 @@
+# Security monitoring configuration for Drone Security Analyst
+
+nighttime:
+  start_hour: 22  # 22:00 (10 PM)
+  end_hour: 5     # 05:00 (5 AM)
+
+telemetry_correlation:
+  max_time_diff_seconds: 120  # Nearest telemetry must be within 2 minutes of frame timestamp
+
+zones:
+  main_gate:
+    restricted_always: false
+    restricted_at_night: true
+    alert_on_presence: false
+    description: "Primary property entrance gate"
+  parking_area:
+    restricted_always: false
+    restricted_at_night: false
+    alert_on_presence: false
+    description: "Open visitor and resident parking lot"
+  garage:
+    restricted_always: true
+    restricted_at_night: true
+    alert_on_presence: true
+    description: "Enclosed vehicle & equipment garage"
+  warehouse:
+    restricted_always: true
+    restricted_at_night: true
+    alert_on_presence: true
+    description: "Restricted storage warehouse"
+
+loitering:
+  min_appearances: 3
+  min_duration_minutes: 5
+  window_minutes: 15
+  explicit_activities:
+    - loitering
+    - lingering
+    - prowling
+
+repeated_vehicle:
+  min_appearances: 3
+  vehicle_types:
+    - car
+    - truck
+    - motorcycle
+  ignore_stationary_parked: true
+
+severities:
+  nighttime_loitering: "HIGH"
+  nighttime_loitering_restricted_always: "CRITICAL"
+  restricted_presence_day: "MEDIUM"
+  restricted_presence_night: "HIGH"
+  repeated_suspicious_activity: "MEDIUM"
+  repeated_suspicious_activity_night: "HIGH"
+
+cooldown_minutes: 10
